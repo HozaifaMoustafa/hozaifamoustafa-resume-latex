@@ -83,6 +83,11 @@
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
+% Marks content a coding agent drafted or estimated that you have not confirmed yet.
+% It renders in red so it cannot slip into a resume you send. Confirm or rewrite
+% every \verify{...} before sending (find them with: grep -n '\\verify{' *.tex).
+\newcommand{\verify}[1]{\textcolor{red}{#1}}
+
 \begin{document}
 
 %----------HEADING----------
