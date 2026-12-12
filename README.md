@@ -54,13 +54,18 @@ This repo is wired for coding agents (Claude Code, Cursor, Copilot, etc.) via `C
 ### Build your resume
 
 Tell your agent:
-> "Help me build my resume. I'm applying for [role]."
+> "Help me build my resume. I'm applying for [role]. Here's the posting: [URL or pasted text]"
 
 The agent will:
 1. Read the HR guide and the `.tex` template
-2. Ask you three questions: target role, whether your degree matches the field, and years of experience
-3. Apply the correct section ordering and formatting rules
-4. Edit the `.tex` file directly — no manual LaTeX required
+2. **Interview you** in short rounds: the exact target role and posting, your background, then each job and project until every bullet has an action and a measurable result
+3. **Tailor to the job**: extract the posting's must-haves and exact keywords and map them to your experience. With no posting, it can search current postings for the role and tailor to the recurring requirements
+4. Apply the section ordering and writing rules (no "I", active voice, bold only for key metrics and keywords)
+5. Edit the `.tex` file directly — no manual LaTeX required
+
+**Nothing imagined slips through.** If the agent drafts a phrasing or estimates a number you did not give it, it wraps it in `\verify{...}`, which prints in **red** in the PDF, and lists it for you to confirm. Confirm or fix every red item before you send the resume.
+
+**Have an old resume as a PDF?** Give it to the agent. It renders the pages to images and reads those, since text extracted from PDFs often loses the layout.
 
 ### Find your technical gaps
 
