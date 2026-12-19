@@ -8,7 +8,7 @@ A clean, professional LaTeX resume template. Fork this repo and build your own r
 
 ![Resume Preview](hozaifamoustafa_resume_preview.png)
 
-See [`hozaifamoustafa_resume.pdf`](hozaifamoustafa_resume.pdf) for the full PDF.
+See [`hozaifamoustafa_resume.pdf`](hozaifamoustafa_resume.pdf) for the full PDF, and [`hozaifamoustafa_resume_instructor.pdf`](hozaifamoustafa_resume_instructor.pdf) for the instructor version.
 
 ---
 
@@ -29,21 +29,32 @@ cd hozaifamoustafa-resume-latex
 
 ### 3. Edit the Template
 
-Open [`hozaifamoustafa_resume.tex`](hozaifamoustafa_resume.tex) and replace the placeholder content with your own:
+Put your name and contact details in [`resume-preamble.tex`](resume-preamble.tex) (the `\resumeHeading` command), then open [`hozaifamoustafa_resume.tex`](hozaifamoustafa_resume.tex) and replace the content with your own:
 
-- Name & contact info
 - Education
 - Work experience
 - Skills
 - Projects
 
+### One resume per kind of role
+
+A general resume reads as nobody's first choice. This repo keeps one version per kind of role. They share the layout and heading in `resume-preamble.tex`, and each file tells one story:
+
+| File | For |
+|---|---|
+| `hozaifamoustafa_resume.tex` | Technical roles: data science, data engineering, AI |
+| `hozaifamoustafa_resume_instructor.tex` | Teaching roles: teaching experience first, industry work as support |
+
+To add another (for example a managerial version), copy one of them, keep `\input{resume-preamble}` at the top, and reorder or rewrite the sections for that role. Experience can appear in more than one version, framed for each reader. Keep each version to one page if you have under 3 years of experience (see the guide, section 2).
+
 ### 4. Compile
 
 ```bash
 pdflatex hozaifamoustafa_resume.tex
+pdflatex hozaifamoustafa_resume_instructor.tex
 ```
 
-This generates `hozaifamoustafa_resume.pdf`.
+Each one generates a PDF with the same name. On Overleaf, upload `resume-preamble.tex` together with the version you compile.
 
 ---
 
@@ -92,8 +103,11 @@ Before editing the template, read [`RESUME_GUIDE.md`](RESUME_GUIDE.md) — it co
 
 ```
 .
-├── hozaifamoustafa_resume.tex           # Main resume source (edit this)
+├── resume-preamble.tex                  # Shared layout and heading (name, contact links)
+├── hozaifamoustafa_resume.tex           # Technical resume (main)
 ├── hozaifamoustafa_resume.pdf           # Compiled output
+├── hozaifamoustafa_resume_instructor.tex # Instructor resume
+├── hozaifamoustafa_resume_instructor.pdf # Compiled output
 ├── hozaifamoustafa_resume_preview.png   # README preview image
 ├── RESUME_GUIDE.md      # HR-informed guide: structure, ATS, gap analysis
 ├── gap_analysis_prompt.md               # Prompt template: "what am I missing?"
