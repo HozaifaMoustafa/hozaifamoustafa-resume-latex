@@ -132,8 +132,8 @@
       {STC TV}{Remote (KSA)}
       {Data Analytics Intern}{Aug 2024}
       \resumeItemListStart
-        \resumeItem{Designed and implemented a predictive recommendation system using hybrid TF-IDF metadata modeling and custom engagement forecasting (ARIMA/SARIMA), driving a 28\% increase in content personalization metrics.}
-        \resumeItem{Streamlined viewer metric definitions, resolving structural churn analysis uncertainties to optimize executive visual dashboards.}
+        \resumeItem{Analyzed 1M+ viewing sessions: series reached 3$\times$ fewer viewers than movies but drew 71\% of watch hours (65 h vs.\ 9 h per viewer).}
+        \resumeItem{Forecast daily watch time with ARIMA/SARIMA and contributed to a hybrid recommender (TF-IDF content similarity and SVD collaborative filtering); later rebuilt it as a tested Python package with baseline-checked forecasts and a data audit. \href{https://github.com/HozaifaMoustafa/Enhance-User-Entanglement-STC-TV-Recommendation-System}{\underline{GitHub}}}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -150,15 +150,15 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{UpHeal RAG System} $|$ \emph{Python, ChromaDB, Sentence Transformers, LLM Agents}}{Nov 2025 -- Jun 2026}
+          {\textbf{UpHeal RAG System} $|$ \emph{Python, FastAPI, ChromaDB, Sentence Transformers, Supabase}}{Nov 2025 -- Jun 2026}
           \resumeItemListStart
-            \resumeItem{Built a multi-agent RAG orchestration system with a Bayesian Network assessment engine to automate healthcare decision workflows. \href{https://github.com/Upheal1/Upheal-RAG-System}{\underline{github.com/Upheal1/Upheal-RAG-System}}}
+            \resumeItem{Planned the build and led the data layer of a mental-health RAG backend: extracted and semantically chunked 24 clinical texts into 26,538 passages, tagged by an LLM agent, retrieved from ChromaDB by a Profiler (Bayesian) $\rightarrow$ Architect $\rightarrow$ Clinical Auditor agent chain; 539 tests with CI. \href{https://github.com/Upheal1/Upheal-RAG-System}{\underline{github.com/Upheal1/Upheal-RAG-System}}}
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{Media Station} $|$ \emph{Python, Scrapy, BERT, Tableau, PostgreSQL}}{Client Project}
+          {\textbf{Arabic Media-Monitoring Platform} $|$ \emph{Python, FastAPI, Redis, PostgreSQL, GLiNER, BERT}}{Client Project}
           \resumeItemListStart
-            \resumeItem{Built an automated data pipeline using asynchronous web scraping and BERT-based sentiment analysis to deliver real-time news monitoring dashboards for a media client.}
+            \resumeItem{Built core parts of an event-driven platform tracking 800+ public figures across Arabic news and social media: the first ingestion engine and database schema, entity linking with role matching (GLiNER), and YouTube/Facebook scrapers feeding Arabic BERT sentiment scoring.}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -168,9 +168,9 @@
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{Salary \& Manager Tracking System} $|$ \emph{Python, Pandas, SQL, Power BI}}{2025}
+          {\textbf{PayTrack: Hours \& Salary Tracker} $|$ \emph{Node.js, Express, React, PostgreSQL}}{2026}
           \resumeItemListStart
-            \resumeItem{Engineered an ETL and database normalization framework to track salary disbursements, audit managerial discrepancies, and flag anomalies via relational data logic. \href{https://github.com/HozaifaMoustafa/tracking-bad-managers-salary-payment}{\underline{github.com/HozaifaMoustafa/tracking-bad-managers-salary-payment}}}
+            \resumeItem{Co-built a multi-user web app that reconciles logged work hours against late, partial salary payments, with calendar import, PDF invoices and demand letters; ran a six-phase QA pass to 359 passing tests (Vitest, Playwright). \href{https://paytrack.vercel.app}{\underline{paytrack.vercel.app}}}
           \resumeItemListEnd
 
       \resumeProjectHeading
