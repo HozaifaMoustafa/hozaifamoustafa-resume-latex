@@ -8,7 +8,7 @@ A clean, professional LaTeX resume template. Fork this repo and build your own r
 
 ![Resume Preview](hozaifamoustafa_resume_preview.png)
 
-See [`hozaifamoustafa_resume.pdf`](hozaifamoustafa_resume.pdf) for the full PDF, and [`hozaifamoustafa_resume_instructor.pdf`](hozaifamoustafa_resume_instructor.pdf) for the instructor version.
+See [`hozaifamoustafa_resume.pdf`](hozaifamoustafa_resume.pdf) for the full PDF, and [`hozaifamoustafa_resume_instructor.pdf`](hozaifamoustafa_resume_instructor.pdf) for the instructor version, and [`hozaifamoustafa_resume_managerial.pdf`](hozaifamoustafa_resume_managerial.pdf) for the managerial version.
 
 ---
 
@@ -44,14 +44,16 @@ A general resume reads as nobody's first choice. This repo keeps one version per
 |---|---|
 | `hozaifamoustafa_resume.tex` | Technical roles: data science, data engineering, AI |
 | `hozaifamoustafa_resume_instructor.tex` | Teaching roles: teaching experience first, industry work as support |
+| `hozaifamoustafa_resume_managerial.tex` | Operations and management roles: running teams, meetings and processes |
 
-To add another (for example a managerial version), copy one of them, keep `\input{resume-preamble}` at the top, and reorder or rewrite the sections for that role. Experience can appear in more than one version, framed for each reader. Keep each version to one page if you have under 3 years of experience (see the guide, section 2).
+To add another, copy one of them, keep `\input{resume-preamble}` at the top, and reorder or rewrite the sections for that role. Experience can appear in more than one version, framed for each reader. Keep each version to one page if you have under 3 years of experience (see the guide, section 2).
 
 ### 4. Compile
 
 ```bash
 pdflatex hozaifamoustafa_resume.tex
 pdflatex hozaifamoustafa_resume_instructor.tex
+pdflatex hozaifamoustafa_resume_managerial.tex
 ```
 
 Each one generates a PDF with the same name. On Overleaf, upload `resume-preamble.tex` together with the version you compile.

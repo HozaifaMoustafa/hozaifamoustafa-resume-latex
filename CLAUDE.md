@@ -11,7 +11,7 @@ This repo is a LaTeX resume template with an HR-informed guide. When a developer
 ### How to conduct this
 
 1. Read `RESUME_GUIDE.md` in full — it is the authoritative source for every structural and content decision.
-2. Read `hozaifamoustafa_resume.tex` — this is the file to edit. There is one file per kind of role (`hozaifamoustafa_resume.tex` is technical, `hozaifamoustafa_resume_instructor.tex` is for teaching roles). Edit the version that matches the target role, or copy one to start a new version. Name and contact details live only in `resume-preamble.tex`.
+2. Read `hozaifamoustafa_resume.tex` — this is the file to edit. There is one file per kind of role (`hozaifamoustafa_resume.tex` is technical, `hozaifamoustafa_resume_instructor.tex` is for teaching roles, `hozaifamoustafa_resume_managerial.tex` is for operations and management roles). Edit the version that matches the target role, or copy one to start a new version. Name and contact details live only in `resume-preamble.tex`.
 3. Ask the user for the following if not already provided:
    - Their target role
    - Their degree field vs. the target role field (same domain or different?)
@@ -28,6 +28,7 @@ This repo is a LaTeX resume template with an HR-informed guide. When a developer
 |---|---|
 | `hozaifamoustafa_resume.tex` | Technical resume source |
 | `hozaifamoustafa_resume_instructor.tex` | Instructor resume source |
+| `hozaifamoustafa_resume_managerial.tex` | Managerial resume source |
 | `resume-preamble.tex` | Shared layout and heading, `\input` by every version |
 | `RESUME_GUIDE.md` | HR criteria, section ordering rules, formatting constraints |
 
