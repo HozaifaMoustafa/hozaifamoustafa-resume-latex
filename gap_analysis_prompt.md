@@ -20,7 +20,7 @@ I need you to analyze my resume and tell me what I am missing technically — sp
 **Current skills on my resume:**
 [Languages, Frameworks, Tools, Platforms — copy-paste from your resume]
 
-**Job description keywords (optional):** [If you have a specific job posting, list the required tools or keywords here]
+**Specific job posting (strongly recommended):** [Paste the full posting text here. A specific posting gives a much sharper answer than a general role. If you do not have one, write "None" and the analysis will use the general requirements for the role.]
 
 ---
 
@@ -35,3 +35,5 @@ Based on the information above, I need you to answer three things:
    - What the deliverable looks like (deployed link, public notebook, installable APK, live API, etc.)
 
 3. **One sentence:** Why does this specific gap hurt my chances with a recruiter for this role?
+
+If anything in my background is unclear, ask me questions before answering instead of guessing. If you assume anything about me, list it separately under "Assumptions" so I can correct it.

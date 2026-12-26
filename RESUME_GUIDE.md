@@ -101,6 +101,31 @@ Architected, Automated, Built, Cut, Delivered, Designed, Drove, Engineered, Impl
 - Remove roles older than 10–15 years unless directly relevant
 - List only the last 2–3 positions if you have many
 
+### Writing style: no pronouns, active voice
+
+Start every bullet with the action verb. Drop the "I" (it is implied on your own resume) and avoid passive constructions that hide who did the work.
+
+| Weak | Strong |
+|---|---|
+| I increased site traffic by 60% by optimizing SEO | Increased site traffic by **60%** by optimizing **SEO** |
+| Was responsible for the data pipeline | Owned the daily **ETL pipeline** processing **2M rows** |
+| Reports were automated using Python | Automated weekly reports with **Python**, saving **6 hours** per week |
+| Helped with the migration to the cloud | Migrated **12 services** to **AWS** with zero downtime |
+
+### Styling: bold only for key metrics and keywords
+
+Inside bullets, the only styling is **bold**, and only for:
+- **Key metrics**: the number that proves impact (`60%`, `2M rows`, `400+ students`)
+- **Keywords**: the tools or skills the target job asks for (`SEO`, `Airflow`, `PostgreSQL`)
+
+Rules:
+- 1–2 bold phrases per bullet at most. If everything is bold, nothing stands out.
+- No italics, underlines, colors, or ALL CAPS inside bullets.
+- Bold the same kind of thing consistently across the whole resume.
+- Structural styling in the template (bold company and project names, italic job titles and dates) stays as is.
+
+In LaTeX: `\resumeItem{Increased site traffic by \textbf{60\%} by optimizing \textbf{SEO}.}`
+
 ---
 
 ## 6. Education Section
@@ -119,17 +144,24 @@ Relevant coursework: ... (only include for students with no experience)
 
 ## 7. Skills Section
 
-- **Group by category:** Languages, Frameworks, Tools, Platforms, Databases, Soft Skills
+Split skills into two kinds, and keep the number of groups small.
+
+- **Technical skills**: what the job's tools and methods are. Use **2–3 groups at most** (e.g. Languages, Frameworks & Tools, Platforms). More groups make a short list look thin and slow down scanning.
+- **Transferable skills**: what carries over to any role or industry: communication, leadership, teaching, stakeholder management, project management, problem solving. Use one line.
+
+Rules:
 - **Do not rate yourself** with stars, bars, or percentages — they are meaningless to reviewers
 - List only skills you can defend in an interview
 - Mirror the keywords in the job description (ATS optimization)
+- **Every transferable skill must be backed by a bullet** in Experience, Projects, or Leadership. "Leadership" alone is a claim; "Led a team of 6..." is proof. If you cannot point to the bullet, drop the skill.
 
 **Example:**
 ```
-Languages:    Python, SQL, JavaScript
-Frameworks:   FastAPI, React, dbt
-Tools:        Git, Docker, Airflow
-Platforms:    AWS (S3, Lambda, Redshift), Azure
+Technical
+  Languages:            Python, SQL, JavaScript
+  Frameworks & Tools:   FastAPI, React, dbt, Git, Docker, Airflow
+  Platforms:            AWS (S3, Lambda, Redshift), Azure
+Transferable:           Technical teaching, team leadership, stakeholder communication
 ```
 
 ---
@@ -170,13 +202,19 @@ Most companies filter resumes through software before a human sees them.
 
 A single generic resume sent to 100 companies will underperform a tailored resume sent to 10.
 
-For each application:
-1. Read the job description carefully
-2. Add the specific tools/skills they mention (if you have them)
-3. Reorder bullets to lead with the most relevant experience
-4. Adjust your title/summary to match the role
+Optimize for **one specific posting**, not for a job title in general. "Data Scientist" at a bank, a startup, and a research lab are three different resumes.
 
-This takes 10–15 minutes per application and meaningfully improves your callback rate.
+For each application:
+1. Read the job description carefully and split it into **must-haves** and **nice-to-haves**
+2. Note the **exact spellings** of tools and titles ("PostgreSQL" vs "Postgres", "Machine Learning Engineer" vs "ML Engineer") and use them where they are true for you
+3. Make a quick coverage check: for each must-have, which bullet proves it? Any must-have with no proof is either a reordering problem or a real gap (see Section 13)
+4. Add the specific tools/skills they mention (only if you have them)
+5. Reorder bullets to lead with the most relevant experience
+6. Adjust your title/summary to match the role
+
+**No specific posting yet?** Read 5–10 current postings for the same role, seniority, and location, and tailor to the requirements that keep recurring. That is a much better target than a guess at what the role needs.
+
+This takes 10–15 minutes per application and meaningfully improves your callback rate. Keep each tailored version on its own git branch (e.g. `apply/acme-data-engineer`) so your base resume stays clean.
 
 ---
 
@@ -193,6 +231,10 @@ This takes 10–15 minutes per application and meaningfully improves your callba
 | Emailing a `.tex` or `.docx` | Always export and send as PDF |
 | Listing every job you have ever had | Curate: only what is relevant and recent |
 | Skills you cannot defend in an interview | Remove them — interviewers will test you |
+| "I" and passive voice ("I was responsible for...") | Start with the action verb: "Owned...", "Built..." |
+| Bold, italics, and colors scattered through bullets | Bold only the key metric and the target keyword |
+| Soft skills listed with no evidence | Back each one with a bullet, or drop it |
+| AI-drafted numbers you never checked | Verify every metric before sending; you will be asked about it |
 
 ---
 
