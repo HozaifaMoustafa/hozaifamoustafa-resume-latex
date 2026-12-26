@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-dark.png" alt="LaTeX Resume Template. An agent that interviews you before it writes a line." width="100%">
-</picture>
+<img src="assets/banner.png" alt="LaTeX Resume Template. An agent that interviews you before it writes a line." width="100%">
 
 <br>
 
@@ -18,10 +15,7 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/before-after-light.png">
-  <img src="assets/before-after-dark.png" alt="Before: I was responsible for the weekly reports. After: Automated weekly reports with Python, cutting the time by 70%, with the guessed number in red." width="100%">
-</picture>
+<img src="assets/before-after.png" alt="Before: I was responsible for the weekly reports. After: Automated weekly reports with Python, cutting the time by 70%, with the guessed number in red." width="100%">
 
 ## What the agent does
 
